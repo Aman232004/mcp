@@ -1,1 +1,1 @@
-# mcp
+# mcp-demo-server
